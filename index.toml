@@ -478,11 +478,6 @@ hash = "af7a7bc7b98551838c08343baa1883334f9c46a45af6fe8d113053edbf21b8cc"
 metafile = true
 
 [[files]]
-file = "mods/chloride.pw.toml"
-hash = "9e14358797c69f863ec2d1a328c5af5c8b3a71b33b73afdbee202165f97b73a8"
-metafile = true
-
-[[files]]
 file = "mods/choicetheorems-overhauled-village.pw.toml"
 hash = "f57e49c9f51ad7cc781f912f27c59a8d8cb165088c67ae832c87b40344d76445"
 metafile = true
@@ -560,11 +555,6 @@ metafile = true
 [[files]]
 file = "mods/cooking-for-blockheads.pw.toml"
 hash = "36653f8b0a058dfd69dc753d39818fcdb24524e2e77f79ed7f0aa15be0c34afd"
-metafile = true
-
-[[files]]
-file = "mods/cooks-collection.pw.toml"
-hash = "338fd079b0c5a2c603ba4606114064dd910617371db86f6e46bc0d351b0d7cd5"
 metafile = true
 
 [[files]]
@@ -1465,6 +1455,11 @@ metafile = true
 [[files]]
 file = "mods/merequester.pw.toml"
 hash = "a08d5ae03bad77fbbf6de663eeffbd04b4dc2fa08748466fe2aea6eeae1252c5"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "1af6778747a6a5cd3caa1e64af09d2060bc48a9e19cb1d35d4b7d804a8a17c58"
 metafile = true
 
 [[files]]
