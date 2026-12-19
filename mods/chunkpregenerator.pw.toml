@@ -1,13 +1,13 @@
 name = "Chunk-Pregenerator"
-filename = "Chunk-Pregenerator-Neoforge-1.21-4.5.4.jar"
+filename = "Chunk-Pregenerator-Neoforge-1.21-4.6.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "926745e6657d7206c8d11b1b8a6a42b96d3eed3d"
+hash = "32e8a2f4e3600ae8093ba422fa019ef8d3d7270b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8748909
+file-id = 10423775
 project-id = 267193

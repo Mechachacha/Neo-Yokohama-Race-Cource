@@ -1,13 +1,13 @@
 name = "AE2 Crystal Science"
-filename = "ae2cs-1.21.1-1.2.1.jar"
+filename = "ae2cs-1.21.1-1.3.0-alpha.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "affe0184797cb4dc18eb31ef68ace9a98bfebb06"
+hash = "c582c45779dbf15b8ad4bfa7d9bb295af61545c8"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8498888
+file-id = 9682451
 project-id = 1435174
