@@ -1833,11 +1833,6 @@ hash = "6c0fac550bb053ee2728144a28819835823dcc6d04ad7897750431fe55100e53"
 metafile = true
 
 [[files]]
-file = "mods/security-craft.pw.toml"
-hash = "6da6b2be309785e5ab8e575010b4f30d66a717ace60b10748271333c09aba523"
-metafile = true
-
-[[files]]
 file = "mods/selene.pw.toml"
 hash = "fa449c0937e159cfce284151b67ba007768e863062dedd3a0f0578c717f48a21"
 metafile = true
