@@ -1,13 +1,13 @@
 name = "Neo Yokohama Race Cource"
 author = "Mecha"
-version = "2.12"
+version = "2.13"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "150dd57237f37a507104f4d62df612e851fb96c5c32b58b9cd9b528ad98a67b9"
+hash = "1972082f99c8aa8f52654b3cd643104616f79d93c03c5d5420a29d2ac07f22fc"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.250"
+neoforge = "21.1.268"

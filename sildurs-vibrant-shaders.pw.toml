@@ -1,13 +1,13 @@
 name = "Sildur's Vibrant shaders"
-filename = "Sildur's Vibrant Shaders v2.02 Extreme.zip"
+filename = "Sildur-s-Vibrant-Shaders-v2.03-Extreme.zip"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "2362f4dd27178879c30374c8f33965999bc350c8"
+hash = "00d4d675766b0ea790fe5814ed9e7c73c0833ed1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8889135
+file-id = 10220585
 project-id = 544096

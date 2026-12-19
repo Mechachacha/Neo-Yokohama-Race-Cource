@@ -1,13 +1,13 @@
-name = "Create Train Utilities (Create Train Doors)"
-filename = "trainutilities-neoforge-3.1.0.jar"
+name = "Create Train Doors (Create Train Utilities)"
+filename = "create-train-doors-neoforge-4.0.0-beta.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6a95dd0e71052cc040538d3ee8a4668fbb01ae4f"
+hash = "3ffd9283eeff0d9867b1e118160f953003d0c4c5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8665338
+file-id = 10361611
 project-id = 1028420

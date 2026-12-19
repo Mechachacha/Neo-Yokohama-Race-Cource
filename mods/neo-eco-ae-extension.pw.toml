@@ -1,13 +1,13 @@
 name = "Neo ECO AE Extension"
-filename = "neoecoae-21.2.0-beta4.jar"
+filename = "neoecoae-21.3.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "59f32626df874fde3b89adb72c25bd84575a539f"
+hash = "ca8c37e3bd4b285a2685ad08387dc2e13db3cde4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8918723
+file-id = 10132902
 project-id = 1460639
