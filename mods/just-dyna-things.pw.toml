@@ -1,13 +1,13 @@
 name = "Just Dyna Things (Just Dire Things addon)"
-filename = "justdynathings-1.20.8.jar"
+filename = "justdynathings-1.20.8-hotfix1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ac57b0af207848494f36185ddc9374882946e730"
+hash = "bd289eb1082a362287e7fcbacc4ae4ce0e7c4418"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10163202
+file-id = 10581517
 project-id = 1189855

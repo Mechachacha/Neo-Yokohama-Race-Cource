@@ -1,13 +1,13 @@
 name = "Collective"
-filename = "collective-1.21.1-9.3.jar"
+filename = "collective-1.21.1-9.8.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c47210f063958313f1ba56ee6e8dfc2cc4873858"
+hash = "0ed375bfb67957a7b1f0717fe4243100b7ec9242"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10414473
+file-id = 10554878
 project-id = 342584
