@@ -1,13 +1,13 @@
 name = "LDLib"
-filename = "ldlib2-neoforge-1.21.1-2.2.51-all.jar"
+filename = "ldlib2-neoforge-1.21.1-2.2.52-all.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e5d77cfd54f7cb9260479309cd9834cc6151cde6"
+hash = "3675deb9e890e025faa7d570828afb23067d619d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10307243
+file-id = 10446607
 project-id = 626676
