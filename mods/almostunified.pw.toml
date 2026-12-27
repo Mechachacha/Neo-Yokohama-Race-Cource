@@ -1,13 +1,13 @@
 name = "Almost Unified"
-filename = "almostunified-neoforge-1.21.1-1.5.0.jar"
+filename = "almostunified-neoforge-1.21.1-1.4.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "cf3afa169fca0be440c92ab6266179a01a2a6996"
+hash = "f9a58fa95780f4b045d30559c1fdaedaa7f0fba3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10435418
+file-id = 8127603
 project-id = 633823
