@@ -1,13 +1,13 @@
 name = "Integrated Terminals"
-filename = "integratedterminals-1.21.1-neoforge-1.11.4-1161.jar"
+filename = "integratedterminals-1.21.1-neoforge-1.11.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3fe77c556c0f9e69e67605ed047620a13e5c72ed"
+hash = "7afbdd68b7d3c6d534a8665a4ed34a1d3883f9f2"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10354560
+file-id = 10499165
 project-id = 295910

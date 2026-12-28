@@ -1,13 +1,13 @@
 name = "TofuCraftReload"
-filename = "tofucraft-1.21.1-12.20.10.1.jar"
+filename = "tofucraft-1.21.1-12.20.11.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b0ad2cf16057dd3f5c2593c0aaafdaca6143eaa4"
+hash = "8b086d62fa57f59cac6b01140033707618051840"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9954021
+file-id = 10460711
 project-id = 317469

@@ -1,13 +1,13 @@
 name = "Psi"
-filename = "Psi-neoforge-1.21.1-110.jar"
+filename = "Psi-neoforge-1.21.1-111.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f4be150631efd276e780b7cc693a71d565ce3e21"
+hash = "0e3d22a32831ce18e04bf66ed7115e06e4d6568c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8786571
+file-id = 10582852
 project-id = 241665
