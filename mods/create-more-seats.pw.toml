@@ -1,13 +1,13 @@
 name = "Create More Seats"
-filename = "cms-neoforge-1.2.0.jar"
+filename = "cms-neoforge-1.2.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "fb8592492a2a8b44b745f6388b21c5ca07d75d87"
+hash = "90aa14b59f01a2baf1e14daf338848c8db7afd53"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8655352
+file-id = 10748179
 project-id = 1533130

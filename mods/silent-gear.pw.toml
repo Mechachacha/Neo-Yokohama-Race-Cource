@@ -1,13 +1,13 @@
 name = "Silent Gear"
-filename = "silent-gear-1.21.1-neoforge-4.2.8.jar"
+filename = "silent-gear-1.21.1-neoforge-4.2.9.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "398079857303f45f14b86aa41870dc1e2bbda828"
+hash = "9888352357af9d0ee83f8d5d1bf573d510ff9ce4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10611498
+file-id = 10659783
 project-id = 297039
