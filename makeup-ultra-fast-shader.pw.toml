@@ -1,13 +1,13 @@
 name = "MakeUp - Ultra Fast | Shaders"
-filename = "MakeUp-UltraFast-9.6b.zip"
+filename = "MakeUp-UltraFast-9.6c.zip"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "a9c8a6e6282baa102002a59a848430346ea81996"
+hash = "57b04255bfc188959785c4404c95491aebb6d28d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9878238
+file-id = 10694475
 project-id = 431203

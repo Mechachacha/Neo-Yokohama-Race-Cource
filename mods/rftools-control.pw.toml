@@ -1,13 +1,13 @@
 name = "RFTools Control"
-filename = "rftoolscontrol-1.21-8.0.4.jar"
+filename = "rftoolscontrol-1.21-8.0.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "65b1ebcf7635abbe1b93393099e13faa175d851e"
+hash = "387e9e61fb8c75d2f0f7c3d8822394075aacfb27"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9869139
+file-id = 10625183
 project-id = 250763

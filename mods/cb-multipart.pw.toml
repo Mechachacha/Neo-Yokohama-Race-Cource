@@ -1,13 +1,13 @@
 name = "CB Multipart"
-filename = "CBMultipart-1.21.1-3.5.0.155.jar"
+filename = "CBMultipart-1.21.1-3.5.0.175.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "754cefc13802393862a05142f55d71669e76bc3d"
+hash = "54209039479fb1d171fd29731df428cd764062d4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7280616
+file-id = 10735142
 project-id = 258426
