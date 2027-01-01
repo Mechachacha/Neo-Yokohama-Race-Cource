@@ -1148,12 +1148,12 @@ metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "0bc425d0e188f18b634e38a1d923a1e13f2c7016a3f78d29572063a53ab08f5a"
+hash = "d6e8d2b020e0107a874517a4a3c15829e6f0c9ed72dc539ae56bac3f03545743"
 metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "cb1fabf5c9f6a242aad83505bf26cea135983ee1ae7d516dbf6bfe28138b9cc5"
+hash = "52d8c3e80d086b5a9004e3b17eb443e649b363ac040520e58e86c0066cfa14ad"
 metafile = true
 
 [[files]]
@@ -1412,13 +1412,8 @@ hash = "9a68b7147925f990361923baf0647016ca2f2249c6f95db8e3c46d997dc175de"
 metafile = true
 
 [[files]]
-file = "mods/mekanism-empowered-core.pw.toml"
-hash = "0a94d95835243b8c07f7ba0b2f47a80a9910bb2f959864c3d78d9454d559a1c4"
-metafile = true
-
-[[files]]
-file = "mods/mekanism-empowered.pw.toml"
-hash = "e9ebf653de7910b0bbef52a94081e00b67357bc880570b5859c1eb983a151c2e"
+file = "mods/mekanism-empowered-unleashed.pw.toml"
+hash = "b4c820d209d7bfa1e979f7be0b31120cfd583e695b4c47c43bcd7ad85effedcd"
 metafile = true
 
 [[files]]

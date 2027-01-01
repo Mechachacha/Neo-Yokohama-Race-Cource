@@ -1,0 +1,13 @@
+name = "Mekanism: Empowered Unleashed"
+filename = "MekanismEmpoweredUnleashed-1.21.1-21.1-1.0.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "408c27572c86d2ee92b1296c947c22f4011ecdc6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9250022
+project-id = 1702076

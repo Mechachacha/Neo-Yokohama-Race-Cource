@@ -1,13 +1,14 @@
 name = "Iron's Spells 'n Spellbooks"
-filename = "irons_spellbooks-1.21.1-4.0.0.jar"
+filename = "irons_spellbooks-1.21.1-3.16.5.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"
-hash = "e4e534180941cbe6d323653ab6df3f8a2cb289be"
+hash = "c64909cff66a7ed2ea5e932ca5e65d6cdcf6ad6c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10753741
+file-id = 10427295
 project-id = 855414
